@@ -181,4 +181,220 @@
     .hero p {
       max-width: 660px;
       color: var(--text-muted);
-  
+      font-size: 1.02rem;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    section.section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 640px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      font-size: 1.45rem;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .contact-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      max-width: 680px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      min-height: 22px;
+    }
+
+    footer {
+      padding: 28px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">
+        <span class="logo-main">DOĞAN YAPI</span>
+        <span class="logo-sub">İnce Yapı &amp; Uygulama</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+      <a href="#iletisim" class="btn-gold">Teklif Alın</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">İnce Yapı &amp; Uygulama Çözümleri</span>
+        <h1>Yaşam ve Çalışma Alanlarınız İçin <span>DOĞAN YAPI</span></h1>
+        <p>
+          Alçıpan, asma tavan, sıva, boya, seramik ve yalıtım uygulamalarında temiz işçilik,
+          planlı teslim ve şeffaf keşif süreciyle projelerinizi hayata geçiriyoruz.
+        </p>
+        <div class="hero-actions">
+          <a href="#iletisim" class="btn-gold">Keşif ve Fiyat İste</a>
+          <a href="#hizmetler" class="btn-outline">Hizmetleri İncele</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="hizmetler" class="section">
+      <div class="container">
+        <h2 class="section-title">Hizmet Kalemlerimiz</h2>
+        <p class="section-subtitle">
+          İç ve dış mekân ince yapı işlerinde malzeme ve uygulama standartlarına uygun çözümler sunuyoruz.
+        </p>
+        <div class="services-grid">
+          <article class="card">
+            <h3>Alçıpan &amp; Bölme Duvar</h3>
+            <p>Mekân planlamasına uygun bölme duvar, giydirme duvar ve dekoratif alçıpan uygulamaları.</p>
+          </article>
+          <article class="card">
+            <h3>Asma Tavan Sistemleri</h3>
+            <p>Aydınlatma uyumuna sahip düz, gizli ışıklı ve modüler asma tavan çözümleri.</p>
+          </article>
+          <article class="card">
+            <h3>Sıva &amp; Boya</h3>
+            <p>Düzgün yüzey hazırlığı, saten/sıva uygulamaları ve iç-dış cephe boya işleri.</p>
+          </article>
+          <article class="card">
+            <h3>Seramik &amp; Yalıtım</h3>
+            <p>Zemin ve duvar seramik kaplamaları ile ısı ve ses yalıtımı uygulamaları.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section">
+      <div class="container">
+        <h2 class="section-title">İletişim &amp; Teklif Formu</h2>
+        <p class="section-subtitle">
+          Proje detaylarınızı ve iletişim bilgilerinizi bırakın, en kısa sürede dönüş sağlayalım.
+        </p>
+        <div class="contact-box">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="adSoyad">Ad Soyad</label>
+              <input type="text" id="adSoyad" name="adSoyad" required placeholder="Adınız ve soyadınız" />
+            </div>
+            <div class="form-group">
+              <label for="telefon">Telefon Numarası</label>
+              <input type="tel" id="telefon" name="telefon" required placeholder="05xx xxx xx xx" />
+            </div>
+            <div class="form-group">
+              <label for="mesaj">İşin Detayı</label>
+              <textarea id="mesaj" name="mesaj" rows="4" required placeholder="Yapılacak işlem, metrekare veya konum bilgisi..."></textarea>
+            </div>
+            <button type="submit" class="btn-gold">Talebi Gönder</button>
+            <div id="formStatus" class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 DOĞAN YAPI — Tüm hakları saklıdır.
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('formStatus');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const ad = document.getElementById('adSoyad').value.trim();
+      statusEl.textContent = ad
+        ? `Teşekkürler ${ad}, talebiniz forma alındı. Hızlı dönüş için doğrudan telefon veya mesajla da ulaşabilirsiniz.`
+        : 'Talebiniz forma alındı.';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
